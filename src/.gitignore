@@ -1,0 +1,6 @@
+# .gitignore
+
+# ... (other ignores like node_modules, dist)
+
+# Environment variables
+.env

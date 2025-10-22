@@ -1,0 +1,16 @@
+{
+  "name": "Vibord — Agile Team Board",
+  "short_name": "Vibord",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c34eb",
+  "theme_color": "#0c78eb",
+  "description": "A lightweight Kanban-style agile board for planning sprints and managing tasks.",
+  "icons": [
+    {
+      "src": "/src/assets/logonew.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
